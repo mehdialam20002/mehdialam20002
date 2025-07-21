@@ -1,5 +1,11 @@
 <h1 align="center">Hi 👋, I'm Mehdi Alam</h1>
-<h3 align="center">MERN Stack Developer | CS Graduate | Building Web Solutions</h3>
+<p align="center">
+<p align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=1000&lines=MERN+Stack+Developer+%7C+CS+Graduate+%7C+Building+Web+Solutions" alt="Typing SVG" />
+</p>
+</p>
+</p>
 
 - 🔭 I’m currently working on **School management platform (MERN stack)**
 
