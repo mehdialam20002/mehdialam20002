@@ -15,8 +15,6 @@
 
 - 👨‍💻 All of my projects are available at [Https://mehdiialam.netlify.app/](Https://mehdiialam.netlify.app/)
 
-- 📝 I regularly write articles on [ideovent.com/blogs](ideovent.com/blogs)
-
 - 💬 Ask me about **Building full-stack MERN applications**
 
 - 📫 How to reach me **mehdialam20002@gmail.com**
